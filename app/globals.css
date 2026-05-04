@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  overscroll-behavior: none;
+}
+
+/* Markdown content styles */
+.markdown > *:first-child { margin-top: 0; }
+.markdown > *:last-child { margin-bottom: 0; }
+
+.markdown p { margin: 0.4em 0; }
+.markdown p:first-child { margin-top: 0; }
+.markdown p:last-child { margin-bottom: 0; }
+
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  font-weight: 700;
+  margin: 0.75em 0 0.3em;
+  color: #f1f5f9;
+}
+.markdown h1 { font-size: 1.25rem; }
+.markdown h2 { font-size: 1.1rem; }
+.markdown h3 { font-size: 1rem; }
+
+.markdown ul { list-style: disc; padding-left: 1.5em; margin: 0.4em 0; }
+.markdown ol { list-style: decimal; padding-left: 1.5em; margin: 0.4em 0; }
+.markdown li { margin: 0.15em 0; }
+
+.markdown strong { font-weight: 700; color: #fdba74; }
+.markdown em { font-style: italic; color: #cbd5e1; }
+
+.markdown code {
+  background: #1e293b;
+  color: #7dd3fc;
+  padding: 0.1em 0.35em;
+  border-radius: 0.3em;
+  font-size: 0.85em;
+  font-family: ui-monospace, monospace;
+}
+
+.markdown pre {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 0.75em 1em;
+  border-radius: 0.5em;
+  overflow-x: auto;
+  margin: 0.5em 0;
+}
+.markdown pre code {
+  background: none;
+  padding: 0;
+  color: #e2e8f0;
+}
+
+.markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.5em 0;
+  font-size: 0.875em;
+}
+.markdown th,
+.markdown td {
+  border: 1px solid #334155;
+  padding: 0.4em 0.75em;
+  text-align: left;
+}
+.markdown th {
+  background: #1e293b;
+  color: #94a3b8;
+  font-weight: 600;
+}
+.markdown tr:nth-child(even) td {
+  background: #0f172a;
+}
+
+.markdown blockquote {
+  border-left: 3px solid #FF6C2F;
+  padding-left: 1em;
+  color: #94a3b8;
+  margin: 0.4em 0;
+  font-style: italic;
+}
+
+.markdown a {
+  color: #fb923c;
+  text-decoration: underline;
+}
+.markdown a:hover {
+  color: #fdba74;
+}
+
+.markdown hr {
+  border: none;
+  border-top: 1px solid #334155;
+  margin: 0.75em 0;
+}
